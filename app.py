@@ -1,3 +1,4 @@
+#mock gpt
 import datetime
 
 conversation_history = [{"role":"system","content":"you are helpfull AI"}]
