@@ -1,3 +1,4 @@
+#contact app
 contacts = []
 
 def addContact(user_inut):
